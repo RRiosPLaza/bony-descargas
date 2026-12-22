@@ -2,10 +2,10 @@
 
 Navegador ultraliviano para Android 9 en adelante, con bloqueo de anuncios y de sitios peligrosos.
 
-## Descargar
+## Descargar (versión 1.0.6)
 
-- **Tablets y teléfonos antiguos:** https://github.com/RRiosPLaza/bony-descargas/releases/latest/download/Bony-32bits.apk
-- **La mayoría de los teléfonos desde 2017:** https://github.com/RRiosPLaza/bony-descargas/releases/latest/download/Bony-64bits.apk
+- **Tablets y teléfonos antiguos:** https://github.com/RRiosPLaza/bony-descargas/raw/main/Bony-32bits.apk
+- **La mayoría de los teléfonos desde 2017:** https://github.com/RRiosPLaza/bony-descargas/raw/main/Bony-64bits.apk
 
 Si uno dice que no es compatible, usa el otro. La primera vez, Android pedirá permiso para instalar apps desde el navegador.
 
